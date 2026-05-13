@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="晶核·龙尉 AI Creative Campaign Lab，围绕 PV、国内信息流广告和海外信息流广告的创意战役展示页。"
+    />
+    <title>晶核 · 龙尉 AI Creative Campaign Lab</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script src="./src/data/promptPacks.js" defer></script>
+    <script src="./src/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-nav" aria-label="页面导航">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <img src="./public/assets/longwei-logo-transparent.png" alt="晶核 · 龙尉" />
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#lab">策略链路</a>
+        <a href="#cases">三条成片</a>
+        <a href="#prompt-lab">Prompt Lab</a>
+        <a href="#iteration">创意延展</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="top" aria-label="晶核龙尉首页视频">
+      <div class="hero-sticky">
+        <div class="hero-media">
+          <video
+            class="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="auto"
+            poster="./新补充/首页参考图新.png"
+          >
+            <source src="./新补充/首页视频新.mp4" type="video/mp4" />
+          </video>
+          <div class="hero-overlay" aria-hidden="true"></div>
+          <div class="hero-hud" aria-hidden="true"></div>
+        </div>
+        <div class="hero-focus-plane" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p>NEW CHARACTER CAMPAIGN LAB</p>
+          <h1>晶核 · 龙尉</h1>
+          <strong>AI Creative Campaign Lab</strong>
+          <span>Character PV × CN Feed Ads × Global Feed Ads</span>
+          <small>A visual strategy case for a new character campaign.</small>
+          <div class="hero-actions">
+            <a href="#lab">Explore Flow</a>
+            <a href="#cases">View Films</a>
+          </div>
+          <div class="hero-pills" aria-label="首页策略标签">
+            <span>Role Insight</span>
+            <span>Audience Split</span>
+            <span>Creative Formula</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="main-lab" id="lab">
+      <aside class="concept-feed" aria-labelledby="concept-title">
+        <div class="feed-header">
+          <p class="eyebrow">Asset Stream</p>
+          <h2 id="concept-title">Concept Feed</h2>
+          <p>Visual exploration for Longwei</p>
+        </div>
+        <div class="feed-viewport" id="concept-feed" aria-label="概念视觉滚动素材流"></div>
+      </aside>
+
+      <section class="strategy-flow" aria-label="创意策略内容">
+        <section class="timeline-panel reveal" aria-labelledby="timeline-title">
+          <div class="section-heading">
+            <p class="eyebrow">Strategy Timeline</p>
+            <h2 id="timeline-title">从角色判断到投放素材</h2>
+          </div>
+          <div class="timeline" aria-label="创意策略瀑布长条">
+            <article>
+              <span>01</span>
+              <h3>角色理解</h3>
+              <strong>龙魂 / 长枪 / 压制</strong>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>受众拆分</h3>
+              <strong>CN 爽点 / Global 玩法</strong>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>创意路径</h3>
+              <strong>PV / 国内 / 海外</strong>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>素材落地</h3>
+              <strong>视频 / UI / 包装</strong>
+            </article>
+            <article>
+              <span>05</span>
+              <h3>下一轮</h3>
+              <strong>角色 / 战斗 / 回流</strong>
+            </article>
+            <article aria-hidden="true">
+              <span>01</span>
+              <h3>角色理解</h3>
+              <strong>龙魂 / 长枪 / 压制</strong>
+            </article>
+            <article aria-hidden="true">
+              <span>02</span>
+              <h3>受众拆分</h3>
+              <strong>CN 爽点 / Global 玩法</strong>
+            </article>
+            <article aria-hidden="true">
+              <span>03</span>
+              <h3>创意路径</h3>
+              <strong>PV / 国内 / 海外</strong>
+            </article>
+            <article aria-hidden="true">
+              <span>04</span>
+              <h3>素材落地</h3>
+              <strong>视频 / UI / 包装</strong>
+            </article>
+            <article aria-hidden="true">
+              <span>05</span>
+              <h3>下一轮</h3>
+              <strong>角色 / 战斗 / 回流</strong>
+            </article>
+          </div>
+        </section>
+
+        <section class="case-stack" id="cases" aria-label="三条视频案例"></section>
+
+        <section class="future-routes reveal" id="iteration" aria-labelledby="iteration-title">
+          <div class="section-heading">
+            <p class="eyebrow">Future Routes</p>
+            <h2 id="iteration-title">后续创意延展</h2>
+          </div>
+          <div class="route-selector" aria-label="后续创意路线选择">
+            <button class="route route-character" type="button">
+              <span>角色厨向</span>
+              <strong>立绘 / 台词 / 登场</strong>
+            </button>
+            <button class="route route-combat" type="button">
+              <span>战斗党向</span>
+              <strong>连招 / 浮空 / 破防</strong>
+            </button>
+            <button class="route route-return" type="button">
+              <span>回流玩家向</span>
+              <strong>新职业 / 活动 / 奖励</strong>
+            </button>
+            <button class="route route-character" type="button" aria-hidden="true" tabindex="-1">
+              <span>角色厨向</span>
+              <strong>立绘 / 台词 / 登场</strong>
+            </button>
+            <button class="route route-combat" type="button" aria-hidden="true" tabindex="-1">
+              <span>战斗党向</span>
+              <strong>连招 / 浮空 / 破防</strong>
+            </button>
+            <button class="route route-return" type="button" aria-hidden="true" tabindex="-1">
+              <span>回流玩家向</span>
+              <strong>新职业 / 活动 / 奖励</strong>
+            </button>
+          </div>
+        </section>
+
+      </section>
+    </main>
+
+    <section class="prompt-lab reveal" id="prompt-lab" aria-labelledby="prompt-title">
+      <div class="prompt-lab-shell">
+        <aside class="role-panel" aria-labelledby="role-title">
+          <div class="role-panel-head">
+            <p class="eyebrow">Role Deck</p>
+            <h2 id="role-title">角色卡组</h2>
+            <span id="role-current">当前角色：龙尉</span>
+          </div>
+          <div class="role-card-deck" id="role-card-deck" aria-label="角色选择"></div>
+        </aside>
+
+        <div class="prompt-terminal">
+          <div class="prompt-head">
+            <div>
+              <p class="eyebrow">AI Prompt Lab</p>
+              <h2 id="prompt-title">信息流广告提示词生成器</h2>
+              <span>按角色与投放方向快速组合信息流广告提示词。</span>
+            </div>
+          </div>
+
+          <div class="prompt-tabs" role="tablist" aria-label="提示词模式">
+            <button class="is-active" type="button" data-mode="cn">国内剧情版</button>
+            <button type="button" data-mode="global">海外</button>
+          </div>
+
+          <div class="prompt-console">
+            <div class="prompt-controls">
+              <div class="prompt-buttons">
+                <button type="button" data-generate="1">随机生成 1 条</button>
+                <button type="button" data-generate="5">生成 5 条</button>
+                <button type="button" data-generate="10">生成 10 条</button>
+              </div>
+              <div class="prompt-locks" id="prompt-locks" aria-label="锁定变量"></div>
+            </div>
+
+            <div class="prompt-preview" id="prompt-preview" aria-label="变量预览"></div>
+            <div class="prompt-result-actions">
+              <button type="button" data-copy-all>Copy All</button>
+              <button type="button" data-regenerate>Regenerate</button>
+            </div>
+            <div class="prompt-results" id="prompt-results" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>晶核 · 龙尉</span>
+      <span>AI Creative Campaign Lab</span>
+    </footer>
+  </body>
+</html>
